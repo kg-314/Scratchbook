@@ -1,0 +1,12 @@
+# Secrets — never commit these
+ScratchBook/GoogleService-Info.plist
+ScratchBook/Secrets.swift
+
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
